@@ -1,0 +1,11 @@
+.banner {
+    position: relative;
+    width: 100%;
+}
+
+.mybtn {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
